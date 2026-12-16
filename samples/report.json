@@ -1,0 +1,271 @@
+{
+  "threshold": 0.45,
+  "unknown_threshold": 0.2,
+  "margin_threshold": 0.5,
+  "n_clips": 15,
+  "summary": {
+    "pass": 9,
+    "flag": 6
+  },
+  "results": [
+    {
+      "clip": "tests/Mira_test1.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.79489,
+      "margin": 1.8264,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Mira": 0.79489,
+        "Nova": 0.12797,
+        "Taro": 0.05769
+      },
+      "duration_s": 3.81,
+      "snr_db": 24.1,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Mira_test2.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.78154,
+      "margin": 1.3654,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Mira": 0.78154,
+        "Nova": 0.1995,
+        "Taro": 0.08873
+      },
+      "duration_s": 3.82,
+      "snr_db": 23.5,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Mira_test3.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.65159,
+      "margin": 0.9171,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Mira": 0.65159,
+        "Nova": 0.26044,
+        "Taro": 0.09081
+      },
+      "duration_s": 3.76,
+      "snr_db": 20.7,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Taro_test1.wav",
+      "expected": "Taro",
+      "best_character": "Taro",
+      "confidence": 0.63654,
+      "margin": 1.3966,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Taro": 0.63654,
+        "Nova": 0.1575,
+        "Mira": 0.04075
+      },
+      "duration_s": 3.1,
+      "snr_db": 28.1,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Taro_test2.wav",
+      "expected": "Taro",
+      "best_character": "Taro",
+      "confidence": 0.70387,
+      "margin": 1.2115,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Taro": 0.70387,
+        "Nova": 0.20958,
+        "Mira": 0.06624
+      },
+      "duration_s": 3.1,
+      "snr_db": 23.5,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Taro_test3.wav",
+      "expected": "Taro",
+      "best_character": "Taro",
+      "confidence": 0.80911,
+      "margin": 1.5227,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Taro": 0.80911,
+        "Nova": 0.17648,
+        "Mira": 0.08441
+      },
+      "duration_s": 2.612,
+      "snr_db": 28.8,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Nova_test1.wav",
+      "expected": "Nova",
+      "best_character": "Nova",
+      "confidence": 0.6066,
+      "margin": 0.9148,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Nova": 0.6066,
+        "Taro": 0.24299,
+        "Mira": 0.22575
+      },
+      "duration_s": 3.545,
+      "snr_db": 25.7,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Nova_test2.wav",
+      "expected": "Nova",
+      "best_character": "Nova",
+      "confidence": 0.55216,
+      "margin": 0.0006,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Nova": 0.55216,
+        "Taro": 0.55185,
+        "Mira": 0.21271
+      },
+      "duration_s": 3.105,
+      "snr_db": 26.3,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Nova_test3.wav",
+      "expected": "Nova",
+      "best_character": "Nova",
+      "confidence": 0.68804,
+      "margin": 1.7103,
+      "verdict": "pass",
+      "reason": "ok",
+      "scores": {
+        "Nova": 0.68804,
+        "Taro": 0.12441,
+        "Mira": 0.12043
+      },
+      "duration_s": 2.925,
+      "snr_db": 22.4,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Mira_test1.wav",
+      "expected": "Taro",
+      "best_character": "Mira",
+      "confidence": 0.79489,
+      "margin": 1.8264,
+      "verdict": "flag",
+      "reason": "wrong_character",
+      "scores": {
+        "Mira": 0.79489,
+        "Nova": 0.12797,
+        "Taro": 0.05769
+      },
+      "duration_s": 3.81,
+      "snr_db": 24.1,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Taro_test1.wav",
+      "expected": "Nova",
+      "best_character": "Taro",
+      "confidence": 0.63654,
+      "margin": 1.3966,
+      "verdict": "flag",
+      "reason": "wrong_character",
+      "scores": {
+        "Taro": 0.63654,
+        "Nova": 0.1575,
+        "Mira": 0.04075
+      },
+      "duration_s": 3.1,
+      "snr_db": 28.1,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Kai_test1.wav",
+      "expected": "Taro",
+      "best_character": "Taro",
+      "confidence": 0.21392,
+      "margin": 0.1134,
+      "verdict": "flag",
+      "reason": "unknown_speaker",
+      "scores": {
+        "Taro": 0.21392,
+        "Nova": 0.191,
+        "Mira": 0.1493
+      },
+      "duration_s": 2.945,
+      "snr_db": 23.3,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Zoe_test1.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.32252,
+      "margin": 0.4871,
+      "verdict": "flag",
+      "reason": "unknown_speaker",
+      "scores": {
+        "Mira": 0.32252,
+        "Taro": 0.19816,
+        "Nova": 0.17995
+      },
+      "duration_s": 4.0,
+      "snr_db": 25.4,
+      "warnings": []
+    },
+    {
+      "clip": "tests/Mira_short.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.3619,
+      "margin": 0.8083,
+      "verdict": "flag",
+      "reason": "short_clip",
+      "scores": {
+        "Mira": 0.3619,
+        "Nova": 0.16126,
+        "Taro": 0.04366
+      },
+      "duration_s": 1.73,
+      "snr_db": 27.9,
+      "warnings": [
+        "short_clip_under_2s"
+      ]
+    },
+    {
+      "clip": "tests/Mira_noisy.wav",
+      "expected": "Mira",
+      "best_character": "Mira",
+      "confidence": 0.08966,
+      "margin": 1.4566,
+      "verdict": "flag",
+      "reason": "low_snr",
+      "scores": {
+        "Mira": 0.08966,
+        "Taro": 0.02089,
+        "Nova": 0.01345
+      },
+      "duration_s": 4.0,
+      "snr_db": 12.2,
+      "warnings": [
+        "low_snr"
+      ]
+    }
+  ]
+}

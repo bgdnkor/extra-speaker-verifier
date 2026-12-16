@@ -1,0 +1,14 @@
+clip,expected,label
+tests/Mira_test1.wav,Mira,match
+tests/Mira_test2.wav,Mira,match
+tests/Mira_test3.wav,Mira,match
+tests/Taro_test1.wav,Taro,match
+tests/Taro_test2.wav,Taro,match
+tests/Taro_test3.wav,Taro,match
+tests/Nova_test1.wav,Nova,match
+tests/Nova_test2.wav,Nova,match
+tests/Nova_test3.wav,Nova,match
+tests/Mira_test1.wav,Taro,mismatch
+tests/Taro_test1.wav,Nova,mismatch
+tests/Kai_test1.wav,Taro,mismatch
+tests/Zoe_test1.wav,Mira,mismatch

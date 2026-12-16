@@ -1,0 +1,16 @@
+clip,expected
+tests/Mira_test1.wav,Mira
+tests/Mira_test2.wav,Mira
+tests/Mira_test3.wav,Mira
+tests/Taro_test1.wav,Taro
+tests/Taro_test2.wav,Taro
+tests/Taro_test3.wav,Taro
+tests/Nova_test1.wav,Nova
+tests/Nova_test2.wav,Nova
+tests/Nova_test3.wav,Nova
+tests/Mira_test1.wav,Taro
+tests/Taro_test1.wav,Nova
+tests/Kai_test1.wav,Taro
+tests/Zoe_test1.wav,Mira
+tests/Mira_short.wav,Mira
+tests/Mira_noisy.wav,Mira

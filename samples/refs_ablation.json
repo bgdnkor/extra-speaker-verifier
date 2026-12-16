@@ -1,0 +1,62 @@
+[
+  {
+    "n_refs": 1,
+    "clean_pass": 0,
+    "clean_total": 9,
+    "wrong_flagged": 2,
+    "wrong_total": 2,
+    "unknown_flagged": 2,
+    "unknown_total": 2,
+    "calibration_accuracy": 0.3077,
+    "recommended_threshold": 0.95,
+    "min_clean_confidence": 0.0
+  },
+  {
+    "n_refs": 2,
+    "clean_pass": 3,
+    "clean_total": 9,
+    "wrong_flagged": 2,
+    "wrong_total": 2,
+    "unknown_flagged": 2,
+    "unknown_total": 2,
+    "calibration_accuracy": 0.9231,
+    "recommended_threshold": 0.25,
+    "min_clean_confidence": 0.205
+  },
+  {
+    "n_refs": 3,
+    "clean_pass": 7,
+    "clean_total": 9,
+    "wrong_flagged": 2,
+    "wrong_total": 2,
+    "unknown_flagged": 2,
+    "unknown_total": 2,
+    "calibration_accuracy": 0.9231,
+    "recommended_threshold": 0.41,
+    "min_clean_confidence": 0.43
+  },
+  {
+    "n_refs": 4,
+    "clean_pass": 8,
+    "clean_total": 9,
+    "wrong_flagged": 2,
+    "wrong_total": 2,
+    "unknown_flagged": 2,
+    "unknown_total": 2,
+    "calibration_accuracy": 0.9231,
+    "recommended_threshold": 0.49,
+    "min_clean_confidence": 0.509
+  },
+  {
+    "n_refs": 5,
+    "clean_pass": 9,
+    "clean_total": 9,
+    "wrong_flagged": 2,
+    "wrong_total": 2,
+    "unknown_flagged": 2,
+    "unknown_total": 2,
+    "calibration_accuracy": 1.0,
+    "recommended_threshold": 0.55,
+    "min_clean_confidence": 0.552
+  }
+]
